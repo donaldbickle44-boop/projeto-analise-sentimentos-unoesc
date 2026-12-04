@@ -1,0 +1,4 @@
+__pycache__/
+.venv/
+*.pyc
+B2W-Reviews01.csv
